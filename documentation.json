@@ -111,6 +111,11 @@
                     "icon": "cctv"
                   },
                   {
+                    "title": "Analytics",
+                    "path": "data/analytics",
+                    "icon": "lucide-chart-no-axes-column"
+                  },
+                  {
                     "title": "Roles",
                     "path": "data/roles",
                     "icon": "circle-user-round"
@@ -135,6 +140,11 @@
                     "title": "Whatsapp",
                     "path": "connections/whatsapp",
                     "icon": "lucide-message-circle-more"
+                  },
+                  {
+                    "title": "LINE",
+                    "path": "connections/line",
+                    "icon": "lucide-message-circle"
                   },
                   {
                     "title": "Meeting Tools",
